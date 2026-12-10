@@ -104,7 +104,7 @@
   "dependencies": {
     "marked": "^18.2.0",
     "node-pty": "^1.1.0",
-    "ws": "^8.22.2"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@monaco-editor/react": "^4.6.0",
